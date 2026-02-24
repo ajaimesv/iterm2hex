@@ -22,15 +22,13 @@ Also, `colors.sh` is a small script to visualize the applied TTY colors.
 
 > **Note:** A hex file is not intended to use with a terminal emulator like Alacitty, Kitty or iTerm.
 
-Try the following from a real TTY terminal:
+Try the following command from a real TTY terminal:
 
 ```shell
 setvtrgb themes/Everblush.hex
 ```
 
-## Thank you
-
-Thanks to:
+## Thanks
 
 - The wonderful [pugixml](https://github.com/zeux/pugixml) project.
 
